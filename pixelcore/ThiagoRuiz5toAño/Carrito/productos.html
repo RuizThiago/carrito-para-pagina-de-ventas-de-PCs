@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de componentes de PC de PixelCore.">
+    <link rel="stylesheet" href="estilo.css">
+    <title>PixelCore | Productos</title>
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">PixelCore</a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="activo" href="productos.html">Productos</a></li>
+                <li><a href="historial.html">Historial</a></li>
+                <li><a href="contactos.html">Contacto</a></li>
+                <li>
+                    <a class="enlace-carrito" href="carrito.html">
+                        <svg class="icono-carrito" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="20" r="1.5"></circle>
+                            <circle cx="18" cy="20" r="1.5"></circle>
+                            <path d="M2 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h9.2a1.6 1.6 0 0 0 1.6-1.3L21 7H5"></path>
+                        </svg>
+                        Carrito
+                        <span class="contador-carrito oculto" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h1 class="titulo-seccion">Todos los productos</h1>
+        <div class="catalogo" id="catalogo"></div>
+    </main>
+
+    <footer class="pie">
+        <h2>PixelCore</h2>
+        <p>Av. Siempre Viva 551</p>
+        <p>+54 9 1233 456 456</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
