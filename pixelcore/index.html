@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PixelCore: componentes de PC gamer al mejor precio, con envío a todo el país.">
+    <meta name="theme-color" content="#08090f">
+    <link rel="stylesheet" href="estilo.css">
+    <title>PixelCore | Componentes de PC gamer</title>
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">PixelCore</a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><a class="activo" href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="historial.html">Historial</a></li>
+                <li><a href="contactos.html">Armá tu PC</a></li>
+                <li>
+                    <a class="enlace-carrito" href="carrito.html">
+                        <svg class="icono-carrito" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="20" r="1.5"></circle>
+                            <circle cx="18" cy="20" r="1.5"></circle>
+                            <path d="M2 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h9.2a1.6 1.6 0 0 0 1.6-1.3L21 7H5"></path>
+                        </svg>
+                        Carrito
+                        <span class="contador-carrito oculto" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="portada">
+            <p class="portada__etiqueta">Hardware de alto rendimiento</p>
+            <h1 class="portada__titulo">Armá la PC gamer de tus sueños</h1>
+            <p class="portada__texto">
+                Procesadores, placas de video, memorias y todo lo que necesitás
+                para armar tu equipo, con envío a todo el país.
+            </p>
+            <div class="portada__acciones">
+                <a class="btn btn--primario" href="productos.html">Ver productos</a>
+                <a class="btn btn--fantasma" href="contactos.html">Armá tu PC</a>
+            </div>
+
+            <ul class="portada__stats">
+                <li class="portada__stat"><strong>+2.500</strong><span>Clientes felices</span></li>
+                <li class="portada__stat"><strong>4.9/5</strong><span>Valoración promedio</span></li>
+                <li class="portada__stat"><strong>24 h</strong><span>Despacho del pedido</span></li>
+                <li class="portada__stat"><strong>12</strong><span>Cuotas sin interés</span></li>
+            </ul>
+        </section>
+
+        <section class="beneficios" aria-label="Beneficios">
+            <article class="beneficio">
+                <p class="beneficio__icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 7h11v8H3z"></path>
+                        <path d="M14 10h4l3 3v2h-7z"></path>
+                        <circle cx="7" cy="18" r="1.8"></circle>
+                        <circle cx="17" cy="18" r="1.8"></circle>
+                    </svg>
+                </p>
+                <h3>Envío a todo el país</h3>
+                <p>Despachamos en 24 h y tenés envío gratis en compras desde $40.000.</p>
+            </article>
+
+            <article class="beneficio">
+                <p class="beneficio__icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"></path>
+                        <path d="M9 12l2 2 4-4"></path>
+                    </svg>
+                </p>
+                <h3>Garantía oficial</h3>
+                <p>Todos los componentes con garantía y respaldo de las mejores marcas.</p>
+            </article>
+
+            <article class="beneficio">
+                <p class="beneficio__icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                        <path d="M3 10h18"></path>
+                        <path d="M7 15h3"></path>
+                    </svg>
+                </p>
+                <h3>Hasta 12 cuotas</h3>
+                <p>Pagá en cuotas sin interés con todas las tarjetas y medios de pago.</p>
+            </article>
+
+            <article class="beneficio">
+                <p class="beneficio__icono" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 13a8 8 0 0 1 16 0"></path>
+                        <rect x="3" y="13" width="4" height="6" rx="1.5"></rect>
+                        <rect x="17" y="13" width="4" height="6" rx="1.5"></rect>
+                        <path d="M20 19a4 4 0 0 1-4 4h-2"></path>
+                    </svg>
+                </p>
+                <h3>Soporte especializado</h3>
+                <p>Te asesoramos para elegir los componentes ideales para tu presupuesto.</p>
+            </article>
+        </section>
+
+        <section>
+            <div class="encabezado-seccion">
+                <h2 class="titulo-seccion">Productos destacados</h2>
+                <a class="btn btn--fantasma" href="productos.html">Ver todos</a>
+            </div>
+            <div class="catalogo" id="catalogo"></div>
+        </section>
+
+        <section class="cta-banda">
+            <div>
+                <h2 class="cta-banda__titulo">¿Listo para potenciar tu setup?</h2>
+                <p class="cta-banda__texto">Escribinos y te armamos una build a medida, sin cargo.</p>
+            </div>
+            <a class="btn btn--primario" href="contactos.html">Armar mi PC</a>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="pie__contenido">
+            <div class="pie__marca">
+                <a class="marca" href="index.html">PixelCore</a>
+                <p>Componentes de PC gamer al mejor precio, con envío a todo el país.</p>
+            </div>
+
+            <nav class="pie__columna" aria-label="Enlaces del sitio">
+                <h3>Tienda</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="historial.html">Historial</a></li>
+                </ul>
+            </nav>
+
+            <div class="pie__columna">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Av. Siempre Viva 551</li>
+                    <li>+54 9 1233 456 456</li>
+                    <li>hola@pixelcore.com.ar</li>
+                </ul>
+            </div>
+
+            <div class="pie__columna">
+                <h3>Atención</h3>
+                <ul>
+                    <li>Lun a Vie · 10 a 19 h</li>
+                    <li>Sáb · 10 a 14 h</li>
+                    <li>Soporte por chat</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pie__bottom">
+            <p>© 2026 PixelCore. Todos los derechos reservados.</p>
+            <p>Hecho para gamers, por gamers.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

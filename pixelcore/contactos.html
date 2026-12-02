@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Armá tu PC a medida con asesoría de PixelCore.">
+    <meta name="theme-color" content="#08090f">
+    <link rel="stylesheet" href="estilo.css">
+    <title>PixelCore | Armá tu PC</title>
+</head>
+<body>
+    <header class="encabezado">
+        <a class="marca" href="index.html">PixelCore</a>
+        <nav class="navegacion" aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="historial.html">Historial</a></li>
+                <li><a class="activo" href="contactos.html">Armá tu PC</a></li>
+                <li>
+                    <a class="enlace-carrito" href="carrito.html">
+                        <svg class="icono-carrito" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="9" cy="20" r="1.5"></circle>
+                            <circle cx="18" cy="20" r="1.5"></circle>
+                            <path d="M2 3h2.2l2.5 12.2a1.6 1.6 0 0 0 1.6 1.3h9.2a1.6 1.6 0 0 0 1.6-1.3L21 7H5"></path>
+                        </svg>
+                        Carrito
+                        <span class="contador-carrito oculto" data-contador-carrito>0</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <section class="portada portada--compacta">
+            <p class="portada__etiqueta">Configurador gamer</p>
+            <h1 class="portada__titulo">Armá y comprá tu PC gamer</h1>
+            <p class="portada__texto">
+                Elegí cada componente, sumá los periféricos que quieras y revisá
+                el total antes de agregar tu build al carrito.
+            </p>
+        </section>
+
+        <div class="configurador" id="configurador" aria-busy="true">
+            <section class="configurador__principal" aria-labelledby="titulo-componentes">
+                <div class="configurador__cabecera">
+                    <div>
+                        <h2 id="titulo-componentes">Elegí tus componentes</h2>
+                        <p>La base de tu PC incluye los componentes esenciales.</p>
+                    </div>
+                    <span class="configurador__paso">1 de 2 · Componentes</span>
+                </div>
+                <div class="configurador__componentes" id="componentes-pc" aria-live="polite">
+                    <p class="cargando">Cargando componentes... Si no aparecen, abrí el sitio con Live Server.</p>
+                </div>
+            </section>
+
+            <aside class="configurador__resumen" aria-labelledby="titulo-resumen">
+                <p class="configurador__etiqueta">Paso 2 · Confirmá tu build</p>
+                <h2 id="titulo-resumen">Resumen de compra</h2>
+                <ul class="resumen-build__lista" id="resumen-build">
+                    <li>Preparando el catálogo...</li>
+                </ul>
+                <div class="resumen-build__total">
+                    <span>Total estimado</span>
+                    <strong id="total-build">$0</strong>
+                </div>
+                <button class="btn btn--primario btn--ancho" id="agregar-build" type="button" disabled>
+                    Agregar build al carrito
+                </button>
+                <p class="configurador__estado" id="estado-build" aria-live="polite">
+                    Elegí los componentes para continuar.
+                </p>
+                <a class="configurador__carrito" href="carrito.html">Ir al carrito y finalizar compra</a>
+                <p class="configurador__nota">
+                    Se agrega una unidad de cada componente elegido. Podés ajustar cantidades desde el carrito.
+                    Revisá compatibilidad técnica antes de finalizar la compra.
+                </p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="pie__contenido">
+            <div class="pie__marca">
+                <a class="marca" href="index.html">PixelCore</a>
+                <p>Componentes de PC gamer al mejor precio, con envío a todo el país.</p>
+            </div>
+
+            <nav class="pie__columna" aria-label="Enlaces del sitio">
+                <h3>Tienda</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="carrito.html">Carrito</a></li>
+                    <li><a href="historial.html">Historial</a></li>
+                </ul>
+            </nav>
+
+            <div class="pie__columna">
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Av. Siempre Viva 551</li>
+                    <li>+54 9 1233 456 456</li>
+                    <li>hola@pixelcore.com.ar</li>
+                </ul>
+            </div>
+
+            <div class="pie__columna">
+                <h3>Atención</h3>
+                <ul>
+                    <li>Lun a Vie · 10 a 19 h</li>
+                    <li>Sáb · 10 a 14 h</li>
+                    <li>Soporte por chat</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pie__bottom">
+            <p>© 2026 PixelCore. Todos los derechos reservados.</p>
+            <p>Hecho para gamers, por gamers.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="armar-pc.js"></script>
+</body>
+</html>
